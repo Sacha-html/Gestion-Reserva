@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sacha\\OneDrive\\Escritorio\\Nueva carpeta\\Prueba1.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73AB0E3B-DDCF-4BE2-BB2E-C8556349EBB3}|WebApplication1\\WebApplication1.csproj|C:\\Users\\sacha\\OneDrive\\Escritorio\\Nueva carpeta\\Prueba1.1\\webapplication1\\models\\prueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AB0E3B-DDCF-4BE2-BB2E-C8556349EBB3}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\prueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AB0E3B-DDCF-4BE2-BB2E-C8556349EBB3}|WebApplication1\\WebApplication1.csproj|c:\\users\\sacha\\onedrive\\escritorio\\nueva carpeta\\prueba1.1\\webapplication1\\controllers\\prueba1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AB0E3B-DDCF-4BE2-BB2E-C8556349EBB3}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\prueba1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Prueba1Controller.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\Nueva carpeta\\Prueba1.1\\WebApplication1\\Controllers\\Prueba1Controller.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\Prueba1Controller.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\Nueva carpeta\\Prueba1.1\\WebApplication1\\Controllers\\Prueba1Controller.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\Prueba1Controller.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T02:01:13.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Prueba.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\Nueva carpeta\\Prueba1.1\\WebApplication1\\Models\\Prueba.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Prueba.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\Nueva carpeta\\Prueba1.1\\WebApplication1\\Models\\Prueba.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Prueba.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAowG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T01:57:49.355Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

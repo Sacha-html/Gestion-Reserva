@@ -1,0 +1,8 @@
+D:\Curso.Youtube\Ejercicios\ejercios1\Ejercicios\obj\Debug\Ejercicios.csproj.AssemblyReference.cache
+D:\Curso.Youtube\Ejercicios\ejercios1\Ejercicios\obj\Debug\Ejercicios.csproj.CoreCompileInputs.cache
+D:\Curso.Youtube\Ejercicios\ejercios1\Ejercicios\bin\Debug\Ejercicios.exe.config
+D:\Curso.Youtube\Ejercicios\ejercios1\Ejercicios\bin\Debug\Ejercicios.exe
+D:\Curso.Youtube\Ejercicios\ejercios1\Ejercicios\bin\Debug\Ejercicios.pdb
+D:\Curso.Youtube\Ejercicios\ejercios1\Ejercicios\obj\Debug\Ejercicios.exe
+D:\Curso.Youtube\Ejercicios\ejercios1\Ejercicios\obj\Debug\Ejercicios.pdb
+D:\Curso.Youtube\Ejercicios\ejercios1\Ejercicios\obj\Debug\Ejercicios.exe.config

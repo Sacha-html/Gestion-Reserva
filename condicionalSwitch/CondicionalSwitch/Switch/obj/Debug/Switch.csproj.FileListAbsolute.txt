@@ -1,0 +1,7 @@
+D:\Curso.Youtube\condicionalSwitch\CondicionalSwitch\Switch\bin\Debug\Switch.exe.config
+D:\Curso.Youtube\condicionalSwitch\CondicionalSwitch\Switch\bin\Debug\Switch.exe
+D:\Curso.Youtube\condicionalSwitch\CondicionalSwitch\Switch\bin\Debug\Switch.pdb
+D:\Curso.Youtube\condicionalSwitch\CondicionalSwitch\Switch\obj\Debug\Switch.csproj.AssemblyReference.cache
+D:\Curso.Youtube\condicionalSwitch\CondicionalSwitch\Switch\obj\Debug\Switch.csproj.CoreCompileInputs.cache
+D:\Curso.Youtube\condicionalSwitch\CondicionalSwitch\Switch\obj\Debug\Switch.exe
+D:\Curso.Youtube\condicionalSwitch\CondicionalSwitch\Switch\obj\Debug\Switch.pdb

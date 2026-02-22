@@ -1,0 +1,10 @@
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\bin\Debug\Reservas.exe.config
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\bin\Debug\Reservas.exe
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\bin\Debug\Reservas.pdb
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\bin\Debug\ClassLibrary.dll
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\bin\Debug\ClassLibrary.pdb
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\obj\Debug\Reservas.csproj.AssemblyReference.cache
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\obj\Debug\Reservas.csproj.CoreCompileInputs.cache
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\obj\Debug\Reservas.csproj.CopyComplete
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\obj\Debug\Reservas.exe
+E:\.Examenprogramacion\DelBarrio_Sacha\Reservas\obj\Debug\Reservas.pdb

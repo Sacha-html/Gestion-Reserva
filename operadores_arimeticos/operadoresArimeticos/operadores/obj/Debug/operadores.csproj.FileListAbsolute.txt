@@ -1,0 +1,7 @@
+D:\Curso.Youtube\operadores_arimeticos\operadoresArimeticos\operadores\bin\Debug\operadores.exe.config
+D:\Curso.Youtube\operadores_arimeticos\operadoresArimeticos\operadores\bin\Debug\operadores.exe
+D:\Curso.Youtube\operadores_arimeticos\operadoresArimeticos\operadores\bin\Debug\operadores.pdb
+D:\Curso.Youtube\operadores_arimeticos\operadoresArimeticos\operadores\obj\Debug\operadores.csproj.AssemblyReference.cache
+D:\Curso.Youtube\operadores_arimeticos\operadoresArimeticos\operadores\obj\Debug\operadores.csproj.CoreCompileInputs.cache
+D:\Curso.Youtube\operadores_arimeticos\operadoresArimeticos\operadores\obj\Debug\operadores.exe
+D:\Curso.Youtube\operadores_arimeticos\operadoresArimeticos\operadores\obj\Debug\operadores.pdb

@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCEE977B-6923-4A02-AB31-0A49C6594B69}|WebAppi\\WebAppi.csproj|c:\\users\\sacha\\onedrive\\escritorio\\sqlyvisual\\gestionusuario001\\webappi\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCEE977B-6923-4A02-AB31-0A49C6594B69}|WebAppi\\WebAppi.csproj|solutionrelative:webappi\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCEE977B-6923-4A02-AB31-0A49C6594B69}|WebAppi\\WebAppi.csproj|c:\\users\\sacha\\onedrive\\escritorio\\sqlyvisual\\gestionusuario001\\webappi\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCEE977B-6923-4A02-AB31-0A49C6594B69}|WebAppi\\WebAppi.csproj|solutionrelative:webappi\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCEE977B-6923-4A02-AB31-0A49C6594B69}|WebAppi\\WebAppi.csproj|c:\\users\\sacha\\onedrive\\escritorio\\sqlyvisual\\gestionusuario001\\webappi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCEE977B-6923-4A02-AB31-0A49C6594B69}|WebAppi\\WebAppi.csproj|solutionrelative:webappi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCEE977B-6923-4A02-AB31-0A49C6594B69}|WebAppi\\WebAppi.csproj|c:\\users\\sacha\\onedrive\\escritorio\\sqlyvisual\\gestionusuario001\\webappi\\controllers\\rolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCEE977B-6923-4A02-AB31-0A49C6594B69}|WebAppi\\WebAppi.csproj|solutionrelative:webappi\\controllers\\rolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RolController.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\WebAppi\\Controllers\\RolController.cs",
+              "RelativeDocumentMoniker": "WebAppi\\Controllers\\RolController.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\WebAppi\\Controllers\\RolController.cs",
+              "RelativeToolTip": "WebAppi\\Controllers\\RolController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T03:57:14.151Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\WebAppi\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "WebAppi\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\WebAppi\\App_Start\\WebApiConfig.cs*",
+              "RelativeToolTip": "WebAppi\\App_Start\\WebApiConfig.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T23:33:41.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\WebAppi\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "WebAppi\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\WebAppi\\Models\\Usuario.cs",
+              "RelativeToolTip": "WebAppi\\Models\\Usuario.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwGUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T04:08:31.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\WebAppi\\Models\\Rol.cs",
+              "RelativeDocumentMoniker": "WebAppi\\Models\\Rol.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionUsuario001\\WebAppi\\Models\\Rol.cs",
+              "RelativeToolTip": "WebAppi\\Models\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T03:46:14.839Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

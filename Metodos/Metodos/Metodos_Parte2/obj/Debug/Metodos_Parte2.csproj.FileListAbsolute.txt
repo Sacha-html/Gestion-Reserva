@@ -1,0 +1,7 @@
+D:\Curso.Youtube\Metodos\Metodos\Metodos_Parte2\bin\Debug\Metodos_Parte2.exe.config
+D:\Curso.Youtube\Metodos\Metodos\Metodos_Parte2\bin\Debug\Metodos_Parte2.exe
+D:\Curso.Youtube\Metodos\Metodos\Metodos_Parte2\bin\Debug\Metodos_Parte2.pdb
+D:\Curso.Youtube\Metodos\Metodos\Metodos_Parte2\obj\Debug\Metodos_Parte2.csproj.AssemblyReference.cache
+D:\Curso.Youtube\Metodos\Metodos\Metodos_Parte2\obj\Debug\Metodos_Parte2.csproj.CoreCompileInputs.cache
+D:\Curso.Youtube\Metodos\Metodos\Metodos_Parte2\obj\Debug\Metodos_Parte2.exe
+D:\Curso.Youtube\Metodos\Metodos\Metodos_Parte2\obj\Debug\Metodos_Parte2.pdb

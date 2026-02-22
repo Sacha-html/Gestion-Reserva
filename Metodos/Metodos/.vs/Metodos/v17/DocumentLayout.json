@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Curso.Youtube\\Metodos\\Metodos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC61D7CE-C50B-407B-A061-C5080135FF69}|Metodos_Parte2\\Metodos_Parte2.csproj|d:\\curso.youtube\\metodos\\metodos\\metodos_parte2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC61D7CE-C50B-407B-A061-C5080135FF69}|Metodos_Parte2\\Metodos_Parte2.csproj|solutionrelative:metodos_parte2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Curso.Youtube\\Metodos\\Metodos\\Metodos_Parte2\\Program.cs",
+              "RelativeDocumentMoniker": "Metodos_Parte2\\Program.cs",
+              "ToolTip": "D:\\Curso.Youtube\\Metodos\\Metodos\\Metodos_Parte2\\Program.cs",
+              "RelativeToolTip": "Metodos_Parte2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T16:42:40.666Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

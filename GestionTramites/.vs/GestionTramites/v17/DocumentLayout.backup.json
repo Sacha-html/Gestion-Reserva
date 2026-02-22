@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionTramites\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4A2B2A1-4E7F-43FB-9DE2-ABAAA1E4463B}|WebAppi\\WebAppi.csproj|c:\\users\\sacha\\onedrive\\escritorio\\sqlyvisual\\gestiontramites\\webappi\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4A2B2A1-4E7F-43FB-9DE2-ABAAA1E4463B}|WebAppi\\WebAppi.csproj|solutionrelative:webappi\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4A2B2A1-4E7F-43FB-9DE2-ABAAA1E4463B}|WebAppi\\WebAppi.csproj|c:\\users\\sacha\\onedrive\\escritorio\\sqlyvisual\\gestiontramites\\webappi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4A2B2A1-4E7F-43FB-9DE2-ABAAA1E4463B}|WebAppi\\WebAppi.csproj|solutionrelative:webappi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4A2B2A1-4E7F-43FB-9DE2-ABAAA1E4463B}|WebAppi\\WebAppi.csproj|C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionTramites\\webappi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4A2B2A1-4E7F-43FB-9DE2-ABAAA1E4463B}|WebAppi\\WebAppi.csproj|solutionrelative:webappi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionTramites\\WebAppi\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "WebAppi\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionTramites\\WebAppi\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "WebAppi\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T00:14:22.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionTramites\\WebAppi\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "WebAppi\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionTramites\\WebAppi\\Models\\Usuario.cs",
+              "RelativeToolTip": "WebAppi\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowGsAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T01:21:02.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionTramites\\WebAppi\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "WebAppi\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\sacha\\OneDrive\\Escritorio\\sqlyvisual\\GestionTramites\\WebAppi\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "WebAppi\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T01:35:05.998Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

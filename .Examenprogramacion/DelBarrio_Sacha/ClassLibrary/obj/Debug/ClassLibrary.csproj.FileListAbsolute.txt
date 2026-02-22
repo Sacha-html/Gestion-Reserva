@@ -1,0 +1,6 @@
+E:\.Examenprogramacion\DelBarrio_Sacha\ClassLibrary\bin\Debug\ClassLibrary.dll
+E:\.Examenprogramacion\DelBarrio_Sacha\ClassLibrary\bin\Debug\ClassLibrary.pdb
+E:\.Examenprogramacion\DelBarrio_Sacha\ClassLibrary\obj\Debug\ClassLibrary.csproj.AssemblyReference.cache
+E:\.Examenprogramacion\DelBarrio_Sacha\ClassLibrary\obj\Debug\ClassLibrary.csproj.CoreCompileInputs.cache
+E:\.Examenprogramacion\DelBarrio_Sacha\ClassLibrary\obj\Debug\ClassLibrary.dll
+E:\.Examenprogramacion\DelBarrio_Sacha\ClassLibrary\obj\Debug\ClassLibrary.pdb

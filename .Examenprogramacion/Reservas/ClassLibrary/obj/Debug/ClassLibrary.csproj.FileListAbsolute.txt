@@ -1,0 +1,6 @@
+E:\.Examenprogramacion\Reservas\ClassLibrary\obj\Debug\ClassLibrary.csproj.AssemblyReference.cache
+E:\.Examenprogramacion\Reservas\ClassLibrary\obj\Debug\ClassLibrary.csproj.CoreCompileInputs.cache
+E:\.Examenprogramacion\Reservas\ClassLibrary\bin\Debug\ClassLibrary.dll
+E:\.Examenprogramacion\Reservas\ClassLibrary\bin\Debug\ClassLibrary.pdb
+E:\.Examenprogramacion\Reservas\ClassLibrary\obj\Debug\ClassLibrary.dll
+E:\.Examenprogramacion\Reservas\ClassLibrary\obj\Debug\ClassLibrary.pdb

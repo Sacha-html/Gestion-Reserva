@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DelBarrioSacha\\GestionDeposito\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{301D80BA-420E-431A-9846-7EB88AD6B03D}|AppiDeposito\\AppiDeposito.csproj|e:\\delbarriosacha\\gestiondeposito\\appideposito\\models\\desposito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{301D80BA-420E-431A-9846-7EB88AD6B03D}|AppiDeposito\\AppiDeposito.csproj|solutionrelative:appideposito\\models\\desposito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{301D80BA-420E-431A-9846-7EB88AD6B03D}|AppiDeposito\\AppiDeposito.csproj|E:\\DelBarrioSacha\\GestionDeposito\\AppiDeposito\\App_Start\\WebApiConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{301D80BA-420E-431A-9846-7EB88AD6B03D}|AppiDeposito\\AppiDeposito.csproj|solutionrelative:AppiDeposito\\App_Start\\WebApiConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{301D80BA-420E-431A-9846-7EB88AD6B03D}|AppiDeposito\\AppiDeposito.csproj|E:\\DelBarrioSacha\\GestionDeposito\\AppiDeposito\\Controllers\\DepositoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{301D80BA-420E-431A-9846-7EB88AD6B03D}|AppiDeposito\\AppiDeposito.csproj|solutionrelative:AppiDeposito\\Controllers\\DepositoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "E:\\DelBarrioSacha\\GestionDeposito\\AppiDeposito\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "AppiDeposito\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "E:\\DelBarrioSacha\\GestionDeposito\\AppiDeposito\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "AppiDeposito\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T19:27:48.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepositoController.cs",
+              "DocumentMoniker": "E:\\DelBarrioSacha\\GestionDeposito\\AppiDeposito\\Controllers\\DepositoController.cs",
+              "RelativeDocumentMoniker": "AppiDeposito\\Controllers\\DepositoController.cs",
+              "ToolTip": "E:\\DelBarrioSacha\\GestionDeposito\\AppiDeposito\\Controllers\\DepositoController.cs",
+              "RelativeToolTip": "AppiDeposito\\Controllers\\DepositoController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T18:25:28.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Desposito.cs",
+              "DocumentMoniker": "E:\\DelBarrioSacha\\GestionDeposito\\AppiDeposito\\Models\\Desposito.cs",
+              "RelativeDocumentMoniker": "AppiDeposito\\Models\\Desposito.cs",
+              "ToolTip": "E:\\DelBarrioSacha\\GestionDeposito\\AppiDeposito\\Models\\Desposito.cs",
+              "RelativeToolTip": "AppiDeposito\\Models\\Desposito.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:28:38.701Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

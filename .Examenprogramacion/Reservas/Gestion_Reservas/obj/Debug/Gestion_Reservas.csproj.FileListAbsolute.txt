@@ -1,0 +1,10 @@
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\bin\Debug\Gestion_Reservas.exe.config
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\bin\Debug\Gestion_Reservas.exe
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\bin\Debug\Gestion_Reservas.pdb
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\obj\Debug\Gestion_Reservas.csproj.AssemblyReference.cache
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\obj\Debug\Gestion_Reservas.csproj.CoreCompileInputs.cache
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\obj\Debug\Gestion_Reservas.exe
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\obj\Debug\Gestion_Reservas.pdb
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\bin\Debug\ClassLibrary.dll
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\bin\Debug\ClassLibrary.pdb
+E:\.Examenprogramacion\Reservas\Gestion_Reservas\obj\Debug\Gestion_Reservas.csproj.CopyComplete
